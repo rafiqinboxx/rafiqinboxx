@@ -9,7 +9,6 @@ I work across product development, research and operations. I like taking a mess
 | Project | What it does | Explore |
 | --- | --- | --- |
 | **Junction** | Connects ChatGPT conversations with a task and project dashboard, Gmail, Google Calendar and WhatsApp. A single-user, self-hosted preview. | [Source](https://github.com/rafiqinboxx/junction) · [Case study](https://rafiqworks.in/work/junction) |
-| **Sprigsy** | An AI wellness app for everyday health questions, food checks and guided routines. Currently a private iPhone MVP. | [Case study](https://rafiqworks.in/work/sprigsy) |
 | **MessageFound** | Finds recurring first-person experiences in public conversations on X and YouTube, then turns the findings into messaging guidance. | [Source](https://github.com/rafiqinboxx/message-found) · [Case study](https://rafiqworks.in/work/message-found) |
 
 ## How I work
